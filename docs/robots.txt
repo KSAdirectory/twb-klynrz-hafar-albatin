@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/twb-klynrz-hafar-albatin/sitemap.xml
